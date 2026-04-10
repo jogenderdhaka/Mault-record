@@ -1,0 +1,9 @@
+{
+  "machineId": "4e660549521bc7f34168e7b1a31b7ccc62d8b72cc5a4d37b2b4afce372fea101",
+  "hostname": "MacBookPro.attlocal.net",
+  "platform": "darwin",
+  "arch": "x64",
+  "nodeVersion": "v22.19.0",
+  "vscodeVersion": "1.105.0",
+  "maultVersion": "0.15.4"
+}

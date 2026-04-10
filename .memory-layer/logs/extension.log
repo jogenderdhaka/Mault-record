@@ -1,0 +1,16 @@
+[2026-04-10T00:13:44.184Z] INFO Mault Memory Layer activation started
+[2026-04-10T00:13:44.185Z] INFO Issue #825: Mault Panel TreeView registered
+[2026-04-10T00:13:44.185Z] INFO Phase 6: Agent Workflows TreeView registered
+[2026-04-10T00:13:44.185Z] INFO Issue #825: Mault Panel registered (routing via publishers)
+[2026-04-10T00:13:44.185Z] INFO #2603: Production Readiness TreeView registered
+[2026-04-10T00:13:44.955Z] INFO No mault.yaml found - showing Setup Required state
+[2026-04-10T00:13:45.049Z] INFO OnboardingScaffolder created: ai-coder-guide
+[2026-04-10T00:13:45.049Z] INFO [DEBUG] Registered initialize command
+[2026-04-10T00:13:45.049Z] INFO Auto-scaffolded: ai-coder-guide
+[2026-04-10T00:21:33.629Z] INFO Mault Memory Layer activation started
+[2026-04-10T00:21:34.087Z] INFO Issue #825: Mault Panel TreeView registered
+[2026-04-10T00:21:34.088Z] INFO Issue #825: Mault Panel registered (routing via publishers)
+[2026-04-10T00:21:34.088Z] INFO Phase 6: Agent Workflows TreeView registered
+[2026-04-10T00:21:34.088Z] INFO #2603: Production Readiness TreeView registered
+[2026-04-10T00:21:34.451Z] INFO No mault.yaml found - showing Setup Required state
+[2026-04-10T00:21:34.466Z] INFO [DEBUG] Registered initialize command
