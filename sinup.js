@@ -21,6 +21,7 @@ const quotes = [
     { text: "The best time to plant a tree was 20 years ago. The second best time is now.", author: "Chinese Proverb" },
     { text: "An unexamined life is not worth living.", author: "Socrates" },
     { text: "Spread love everywhere you go. Let no one ever come to you without leaving happier.", author: "Mother Teresa" },
+    { text: "The secret of getting ahead is getting started.", author: "Mark Twain" },
 ];
 
 // ANSI color codes for terminal styling
